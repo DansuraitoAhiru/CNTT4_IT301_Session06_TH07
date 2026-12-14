@@ -43,7 +43,7 @@ Hiển thị menu chính (1 đến 5) và nhận lựa chọn từ người dùn
               thêm ma vào cuối ket_qua
       trả về ket_qua
   ```
-- Số phần tử bị xét trong trường hợp xấu nhất: Khi toàn bộ n lượt là n người chơi khác nhau hoàn toàn, ở lượt thứ i phải dò hết i - 1 phần tử đã có trong `ket_qua` nên tổng số phần tử phải xét là `0 + 1 + 2 + ... + (n - 1) = n * (n - 1) / 2` (xấp xỉ `n^2 / 2`, độ phức tạp `O(n^2)`)
+- Số phần tử bị xét trong trường hợp xấu nhất: Khi toàn bộ n lượt là n người chơi khác nhau hoàn toàn, ở lượt thứ i phải dò hết i - 1 phần tử đã có trong `ket_qua` nên tổng số phần tử phải xét là `0 + 1 + 2 + ... + (n - 1) = n * (n - 1) / 2` = `n^2 - n / 2`, độ phức tạp `O(n^2)`)
 
 ### Giải pháp 2
 
