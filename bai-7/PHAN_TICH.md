@@ -7,7 +7,7 @@
 | 1 | Mã người dùng (str) | Thêm mã vào cuối danh sách và thông báo số lượt hiện tại | Mã `0` và `999999` hợp lệ; `000003` là mã 3, Mã `< 0`, `> 999999`, có chữ hoặc rỗng in thông báo lỗi |
 | 2 | Lựa chọn giải pháp 1 hoặc 2 (int) | In <k> người chơi: (10 mã đầu, mã in đủ 6 chữ số).  | Người lắc nhiều lần chỉ xuất hiện 1 lần ở vị trí lượt đầu tiên, Danh sách rỗng trả list rỗng (`0 người chơi:`) |
 | 3 | Mã người dùng (str) | Đếm, in số lượt tham gia của mã đó, `0`, `999999`, `000003` hợp lệ, danh sách rỗng trả 0, mã ngoài `0–999999`, có chữ, âm hoặc trống -> in thông báo lỗi |
-| 4 | - | In bảng `n \| giải pháp 1 (ms) \| giải pháp 2 (ms)` | Dữ liệu lớn tạo mới để đo không làm thay đổi danh sách lượt hiện tại |
+| 4 | - | In bảng `n \| giải pháp 1 (ms) \| giải pháp 2 (ms)` | - |
 | 5 | Lựa chọn 1–5 (int) | Thoát chương trình và in mata ou | Nhập lựa chọn menu sai in thông báo lỗi và in lại menu chính |
 
 ## 2. Luồng chương trình
