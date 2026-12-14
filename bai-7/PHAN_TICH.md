@@ -47,7 +47,6 @@ Hiển thị menu chính (1 đến 5) và nhận lựa chọn từ người dùn
 
 ### Giải pháp 2
 
-- Điểm mấu chốt dựa vào dữ liệu: Mã người dùng luôn là số nguyên nằm trong đoạn cố định từ 0 đến 999999, nhờ đó có thể dùng chính mã người dùng làm chỉ số mảng trong một list đánh dấu (mảng đếm trực tiếp), tra cứu trạng thái đã gặp hay chưa chỉ mất O(1) mà không cần dict hay set
 - Ý tưởng: Tạo list đánh dấu seen = [False] * 1000000 giống biến cắm cờ và result = [], duyệt từng mã theo đúng thứ tự lượt lắc: nếu seen[ma] đang là False thì đổi thành True và append đó mà vào result; nếu đã là True thì bỏ qua ngay.
 - Minh họa trên 8 lượt mẫu:
   - Khởi tạo `da_thay` gồm `1.000.000` ô đều là `False`, `ket_qua = []`
