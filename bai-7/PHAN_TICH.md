@@ -13,12 +13,12 @@
 ## 2. Luồng chương trình
 
 Hiển thị menu chính (1 đến 5) và nhận lựa chọn từ người dùng:
-   - Chọn 1: Nhập mã người dùng; kiểm tra là số nguyên trong `0–999999`. Nếu sai -> in lỗi và quay lại menu. Nếu đúng -> thêm vào cuối danh sách lượt và in xác nhận (mã 6 chữ số + tổng số lượt).
-   - Chọn 2: Hiển thị menu phụ (1. Giải pháp 1  2. Giải pháp 2) và đọc lựa chọn. Nếu không phải 1 hoặc 2 -> in lỗi và quay lại menu chính, đúng -> gọi `unique_v1` hoặc `unique_v2` rồi in `<k> người chơi: ... (tối đa 10 mã đầu, định dạng đủ 6 chữ số).
-   - Chọn 3: Nhập mã người dùng (`0–999999`); nếu sai -> in lỗi và quay lại menu. Nếu đúng -> đếm số lần xuất hiện trong danh sách lượt và in kết quả.
-   - Chọn 4: Đo thời gian chạy `unique_v1` và `unique_v2` với `n = 2.000, 4.000, 8.000`, rồi in bảng so sánh theo `ms`.
-   - Chọn 5: Thoát vòng lặp và kết thúc chương trình.
-   - Nhập khác 1–5: In thông báo lỗi lựa chọn và hiển thị lại menu chính.
+   - Chọn 1: Nhập mã người dùng; kiểm tra là số nguyên trong `0–999999`. Nếu sai -> in lỗi và quay lại menu. Nếu đúng -> thêm vào cuối danh sách lượt và in xác nhận (mã 6 chữ số + tổng số lượt)
+   - Chọn 2: Hiển thị menu phụ (1. Giải pháp 1  2. Giải pháp 2) và đọc lựa chọn. Nếu không phải 1 hoặc 2 -> in lỗi và quay lại menu chính, đúng -> gọi `unique_v1` hoặc `unique_v2` rồi in `<k> người chơi: ... (tối đa 10 mã đầu, định dạng đủ 6 chữ số)
+   - Chọn 3: Nhập mã người dùng (`0–999999`); nếu sai -> in lỗi và quay lại menu. Nếu đúng -> đếm số lần xuất hiện trong danh sách lượt và in kết quả
+   - Chọn 4: Đo thời gian chạy `unique_v1` và `unique_v2` với `n = 2.000, 4.000, 8.000`, rồi in bảng so sánh theo ms
+   - Chọn 5: Thoát vòng lặp và kết thúc chương trình
+   - Nhập khác 1–5: In thông báo lỗi lựa chọn và hiển thị lại menu chính
 
 ## 3. Hai giải pháp
 
